@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Touch Keyboard
+Comment=Open or close the on-screen keyboard
+Exec=adamite-keyboard
+Icon=input-keyboard
+Categories=Utility;Accessibility;
+Keywords=osk;on-screen;virtual;touch;type;

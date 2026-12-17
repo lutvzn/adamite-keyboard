@@ -1,0 +1,119 @@
+/* The keyboard's own style. The program sets the --accent colors, and how large the rest of it is. */
+.keys {
+  background: #0c100f;
+}
+
+.keyboard {
+  padding: 4px;
+  font-size: 17pt;
+}
+
+.keyboard.pin {
+  font-size: 22pt;
+}
+
+.medium .keyboard {
+  font-size: 28pt;
+}
+
+.medium .keyboard.pin {
+  font-size: 36pt;
+}
+
+.medium button.key.dark {
+  font-size: 20pt;
+}
+
+.large .keyboard {
+  font-size: 50pt;
+}
+
+.large .keyboard.pin {
+  font-size: 64pt;
+}
+
+.large button.key.dark {
+  font-size: 36pt;
+}
+
+/* Only the face of a key is drawn. The finger can land anywhere in its cell. */
+button.key {
+  min-width: 0;
+  min-height: 0;
+  padding: 2px;
+  border-radius: 0;
+  background: none;
+  font-weight: normal;
+}
+
+button.key > :not(popover) {
+  border-radius: 10px;
+  background: #2b3534;
+}
+
+/* The buttons of a game controller, in the corner of the keys. */
+.badge {
+  margin: 4px;
+  opacity: 0;
+}
+
+.gamepad .badge {
+  opacity: 1;
+}
+
+.badge.letters {
+  min-width: 14px;
+  padding: 2px 5px;
+  border-radius: 999px;
+  background: #c5cecc;
+  color: #121716;
+  font-size: 9pt;
+  font-weight: bold;
+}
+
+/* On a 7-inch screen this key is too small for both. */
+.gamepad .keys:not(.medium):not(.large) .key.close overlay > :not(.badge) {
+  opacity: 0;
+}
+
+/* Where a game controller is. */
+.gamepad button.key.cursor > :not(popover) {
+  box-shadow: inset 0 0 0 3px white;
+}
+
+popover.choices > contents {
+  min-width: 0;
+  padding: 2px 0;
+  border-radius: 10px;
+  background: #3a4746;
+  font-size: 17pt;
+}
+
+popover.choices label {
+  min-height: 42px;
+  border-radius: 10px;
+}
+
+popover.choices label.on {
+  background: var(--accent-bg-color);
+  color: var(--accent-fg-color);
+}
+
+button.key.dark {
+  font-size: 13pt;
+}
+
+button.key.dark > :not(popover) {
+  background: #1a2221;
+}
+
+button.key.enter > :not(popover),
+button.key.on > :not(popover) {
+  background: var(--accent-bg-color);
+  color: var(--accent-fg-color);
+}
+
+button.key.down > :not(popover) {
+  background: #5d7370;
+  color: white;
+}

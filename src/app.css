@@ -1,0 +1,15 @@
+/* Adamite's dark turquoise. */
+:root {
+  --accent-bg-color: #40e0d0;
+  --accent-fg-color: #121716;
+}
+
+.keys,
+popover {
+  color: #dde4e2;
+}
+
+button.key {
+  border: none;
+  box-shadow: none;
+}

@@ -1,0 +1,5 @@
+# Everything needed to build and test the keyboard. See README.md.
+FROM registry.fedoraproject.org/fedora:45
+RUN dnf -y install --setopt=install_weak_deps=False \
+        cargo clippy rustfmt gcc gtk4-devel gtk4-layer-shell-devel libxkbcommon-utils && \
+    dnf clean all
